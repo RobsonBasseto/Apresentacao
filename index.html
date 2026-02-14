@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional | Desenvolvedor .NET</title>
+    <!-- Favicon placeholder -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+    <style>
+        /* Importando uma fonte moderna e limpa */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #2ecc71;
+            --bg-color: #ffffff;
+            --bg-light: #f8f9fa;
+            --text-color: #333333;
+            --text-muted: #666666;
+            --container-width: 1000px;
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset e Estilos Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        .container {
+            max-width: var(--container-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1, h2, h3 {
+            color: var(--primary-color);
+            line-height: 1.2;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 100px 0;
+            text-align: center;
+            border-bottom: 1px solid #e1e8ed;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            color: var(--secondary-color);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero .tagline {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid var(--secondary-color);
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #2980b9;
+            border-color: #2980b9;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--secondary-color);
+            margin-right: 10px;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--secondary-color);
+            color: #fff;
+        }
+
+        /* Seções */
+        .section {
+            padding: 80px 0;
+        }
+
+        .bg-light {
+            background-color: var(--bg-light);
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section h2::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-center h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .content p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            color: #444;
+            max-width: 800px;
+        }
+
+        /* Tecnologias Grid */
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .tech-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: 600;
+            color: var(--primary-color);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            border: 1px solid #eee;
+            transition: var(--transition);
+        }
+
+        .tech-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+
+        /* Contato */
+        .contact-links {
+            margin-top: 30px;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 40px 0;
+            background-color: var(--primary-color);
+            color: #bdc3c7;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+            .section {
+                padding: 60px 0;
+            }
+            .tech-grid {
+                grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 60px 0;
+            }
+            .btn {
+                display: block;
+                width: 100%;
+                margin-bottom: 10px;
+            }
+            .btn-outline {
+                margin-right: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1>Seu Nome</h1>
+            <p class="subtitle">Desenvolvedor .NET</p>
+            <p class="tagline">Focado em performance, estabilidade e soluções cross-platform.</p>
+            <a href="#contato" class="btn">Entre em contato</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- SEÇÃO: SOBRE MIM - Resumo da trajetória e abordagem profissional -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <h2>Sobre Mim</h2>
+                <div class="content">
+                    <p>
+                        Sou um Desenvolvedor .NET com experiência prática no desenvolvimento de um produto Web e Mobile (usando MAUI/Xamarin).
+                        Meu trabalho envolve a criação de APIs REST e a arquitetura de componentes reutilizáveis.
+                        No dia a dia, utilizo C#, .NET, Entity Framework, PostgreSQL e SQL Server, e também faço a integração com front-ends modernos.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: ABORDAGEM TÉCNICA - Foco em performance, estabilidade e refatoração -->
+        <section id="abordagem-tecnica" class="section bg-light">
+            <div class="container">
+                <h2>Minha Abordagem Técnica</h2>
+                <div class="content">
+                    <p>
+                        Meu foco principal é garantir a performance, estabilidade e fácil manutenção das aplicações em produção.
+                        Já participei de refatorações de componentes críticos, otimização de telas que lidavam com grande volume de dados
+                        e na redução de falhas em ambientes reais.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: ALÉM DO CÓDIGO - Soft skills, comunicação e colaboração -->
+        <section id="alem-do-codigo" class="section">
+            <div class="container">
+                <h2>Além do Código</h2>
+                <div class="content">
+                    <p>
+                        Além da técnica, tenho investido ativamente no desenvolvimento da minha comunicação profissional através de cursos
+                        e da aplicação prática desses conceitos. Isso me permite contribuir com clareza em discussões técnicas,
+                        alinhar expectativas com diferentes áreas (como Produto e Design) e participar de decisões de arquitetura de forma mais objetiva.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: TECNOLOGIAS - Lista visual de ferramentas e frameworks -->
+        <section id="tecnologias" class="section bg-light">
+            <div class="container">
+                <h2>Tecnologias</h2>
+                <div class="tech-grid">
+                    <div class="tech-card">C#</div>
+                    <div class="tech-card">.NET</div>
+                    <div class="tech-card">MAUI</div>
+                    <div class="tech-card">Xamarin</div>
+                    <div class="tech-card">Entity Framework</div>
+                    <div class="tech-card">PostgreSQL</div>
+                    <div class="tech-card">SQL Server</div>
+                    <div class="tech-card">APIs REST</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: OBJETIVO E CONTATO - Chamada para ação e busca de oportunidades -->
+        <section id="contato" class="section">
+            <div class="container text-center">
+                <h2>Objetivo & Contato</h2>
+                <p>
+                    Busco oportunidades em projetos desafiadores com .NET e desenvolvimento cross-platform onde eu possa
+                    gerar impacto técnico real, manter uma comunicação eficaz e continuar em evolução constante.
+                </p>
+                <div class="contact-links">
+                    <a href="#" class="btn btn-outline">LinkedIn</a>
+                    <a href="mailto:seuemail@exemplo.com" class="btn">Enviar E-mail</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Seu Nome. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
